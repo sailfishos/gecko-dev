@@ -568,7 +568,7 @@ index 000000000000..4432494acd25
 +../../../gecko-qt/dom/system/qt
 \ No newline at end of file
 diff --git a/gfx/2d/2D.h b/gfx/2d/2D.h
-index e59dba7508b1..52a240a8f78d 100644
+index 7e0d64dcd4d2..ae3ca99aea47 100644
 --- a/gfx/2d/2D.h
 +++ b/gfx/2d/2D.h
 @@ -37,7 +37,7 @@
@@ -580,7 +580,7 @@ index e59dba7508b1..52a240a8f78d 100644
  #  ifndef MOZ_ENABLE_FREETYPE
  #    define MOZ_ENABLE_FREETYPE
  #  endif
-@@ -2057,7 +2057,7 @@ class GFX2D_API Factory {
+@@ -2075,7 +2075,7 @@ class GFX2D_API Factory {
        bool aHasColorGlyphs = false);
  #endif
  
@@ -656,7 +656,7 @@ index 381dfe0c0b3a..4c8d36876859 100644
   public:
    MOZ_DECLARE_REFCOUNTED_VIRTUAL_TYPENAME(NativeFontResourceFontconfig,
 diff --git a/gfx/2d/UnscaledFontFreeType.h b/gfx/2d/UnscaledFontFreeType.h
-index 2194c8e7764a..ae05dcc690ec 100644
+index 1514dc21573b..660d1fc78d44 100644
 --- a/gfx/2d/UnscaledFontFreeType.h
 +++ b/gfx/2d/UnscaledFontFreeType.h
 @@ -71,7 +71,7 @@ class UnscaledFontFreeType : public UnscaledFont {
@@ -885,10 +885,10 @@ index 48b9c4403951..34bb040965d9 100644
 +if CONFIG['MOZ_WIDGET_TOOLKIT'] == 'qt':
 +    CXXFLAGS += CONFIG['MOZ_QT_CFLAGS']
 diff --git a/gfx/thebes/SharedFontList.cpp b/gfx/thebes/SharedFontList.cpp
-index 3602e83b2f40..4d98e0b0134a 100644
+index f049c174b38b..e48cceaaaae4 100644
 --- a/gfx/thebes/SharedFontList.cpp
 +++ b/gfx/thebes/SharedFontList.cpp
-@@ -311,7 +311,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
+@@ -316,7 +316,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
      auto* face = facePtrs[0].ToPtr<Face>(aList);
      if (face && face->HasValidDescriptor()) {
        aFaceList.AppendElement(face);
@@ -897,7 +897,7 @@ index 3602e83b2f40..4d98e0b0134a 100644
        if (face->mSize) {
          return true;
        }
-@@ -342,7 +342,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
+@@ -347,7 +347,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
      auto* face = facePtrs[faceIndex].ToPtr<Face>(aList);
      if (face && face->HasValidDescriptor()) {
        aFaceList.AppendElement(face);
@@ -906,7 +906,7 @@ index 3602e83b2f40..4d98e0b0134a 100644
        if (face->mSize) {
          return true;
        }
-@@ -367,7 +367,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
+@@ -372,7 +372,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
        face = facePtrs[order[trial]].ToPtr<Face>(aList);
        if (face && face->HasValidDescriptor()) {
          aFaceList.AppendElement(face);
@@ -915,7 +915,7 @@ index 3602e83b2f40..4d98e0b0134a 100644
          if (face->mSize) {
            return true;
          }
-@@ -412,7 +412,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
+@@ -417,7 +417,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
        } else if (distance == minDistance) {
          if (matched) {
            aFaceList.AppendElement(matched);
@@ -924,7 +924,7 @@ index 3602e83b2f40..4d98e0b0134a 100644
            if (matched->mSize) {
              anyNonScalable = true;
            }
-@@ -426,7 +426,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
+@@ -431,7 +431,7 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
    MOZ_ASSERT(matched, "didn't match a font within a family");
    if (matched) {
      aFaceList.AppendElement(matched);
@@ -933,7 +933,7 @@ index 3602e83b2f40..4d98e0b0134a 100644
      if (matched->mSize) {
        anyNonScalable = true;
      }
-@@ -439,14 +439,14 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
+@@ -444,14 +444,14 @@ bool Family::FindAllFacesForStyleInternal(FontList* aList,
  void Family::FindAllFacesForStyle(FontList* aList, const gfxFontStyle& aStyle,
                                    nsTArray<Face*>& aFaceList,
                                    bool aIgnoreSizeTolerance) const {
@@ -951,10 +951,10 @@ index 3602e83b2f40..4d98e0b0134a 100644
    // the requested style. If specifically-sized bitmap faces are supported,
    // we need to additionally filter the list to choose the appropriate size.
 diff --git a/gfx/thebes/SharedFontList.h b/gfx/thebes/SharedFontList.h
-index 52d9a62ab4c7..e273449d8af0 100644
+index 80b481e700a0..2951116178ac 100644
 --- a/gfx/thebes/SharedFontList.h
 +++ b/gfx/thebes/SharedFontList.h
-@@ -170,7 +170,7 @@ struct Face {
+@@ -166,7 +166,7 @@ struct Face {
      nsCString mDescriptor;  // descriptor that can be used to instantiate a
                              // platform font reference
      uint16_t mIndex;        // an index used with descriptor (on some platforms)
@@ -963,7 +963,7 @@ index 52d9a62ab4c7..e273449d8af0 100644
      uint16_t mSize;  // pixel size if bitmap; zero indicates scalable
  #endif
      bool mFixedPitch;                  // is the face fixed-pitch (monospaced)?
-@@ -185,7 +185,7 @@ struct Face {
+@@ -181,7 +181,7 @@ struct Face {
    Face(FontList* aList, const InitData& aData)
        : mDescriptor(aList, aData.mDescriptor),
          mIndex(aData.mIndex),
@@ -972,7 +972,7 @@ index 52d9a62ab4c7..e273449d8af0 100644
          mSize(aData.mSize),
  #endif
          mFixedPitch(aData.mFixedPitch),
-@@ -204,7 +204,7 @@ struct Face {
+@@ -200,7 +200,7 @@ struct Face {
  
    String mDescriptor;
    uint16_t mIndex;
@@ -1010,7 +1010,7 @@ index 9cc3a4bfd5f1..233eeb817aba 100644
  #  include "gfxWindowsPlatform.h"
  #  define gfxToolkitPlatform gfxWindowsPlatform
 diff --git a/gfx/thebes/gfxFcPlatformFontList.cpp b/gfx/thebes/gfxFcPlatformFontList.cpp
-index 193ef01ee1cf..4b04447a90be 100644
+index 277ce68ccfac..093db253a956 100644
 --- a/gfx/thebes/gfxFcPlatformFontList.cpp
 +++ b/gfx/thebes/gfxFcPlatformFontList.cpp
 @@ -40,6 +40,8 @@
@@ -1022,7 +1022,7 @@ index 193ef01ee1cf..4b04447a90be 100644
  #endif
  
  #ifdef MOZ_X11
-@@ -1604,7 +1606,9 @@ nsresult gfxFcPlatformFontList::InitFontListForPlatform() {
+@@ -1607,7 +1609,9 @@ nsresult gfxFcPlatformFontList::InitFontListForPlatform() {
    mLocalNames.Clear();
    mFcSubstituteCache.Clear();
  
@@ -1032,7 +1032,7 @@ index 193ef01ee1cf..4b04447a90be 100644
  
    mAlwaysUseFontconfigGenerics = PrefFontListsUseOnlyGenerics();
    mOtherFamilyNamesInitialized = true;
-@@ -1673,7 +1677,9 @@ nsresult gfxFcPlatformFontList::InitFontListForPlatform() {
+@@ -1676,7 +1680,9 @@ nsresult gfxFcPlatformFontList::InitFontListForPlatform() {
      return NS_OK;
    }
  
@@ -1769,10 +1769,10 @@ index 229a43854e8e..34c5e82e6f55 100644
        return true;
  #elif defined(XP_MACOSX)
 diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
-index 1a2f3169f5ad..3e005dac3b1a 100644
+index c12bf39def51..fa12f2ef2dd2 100644
 --- a/modules/libpref/init/StaticPrefList.yaml
 +++ b/modules/libpref/init/StaticPrefList.yaml
-@@ -6234,7 +6234,7 @@
+@@ -6240,7 +6240,7 @@
    value: false
    mirror: always
  

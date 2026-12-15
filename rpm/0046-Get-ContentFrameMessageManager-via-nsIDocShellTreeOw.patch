@@ -13,10 +13,10 @@ Signed-off-by: Raine Makelainen <raine.makelainen@jolla.com>
  1 file changed, 9 insertions(+), 1 deletion(-)
 
 diff --git a/docshell/base/nsDocShell.cpp b/docshell/base/nsDocShell.cpp
-index feaae5006bda..22a79dcfc990 100644
+index 9ea442d1f8e8..35bdedba5234 100644
 --- a/docshell/base/nsDocShell.cpp
 +++ b/docshell/base/nsDocShell.cpp
-@@ -3179,7 +3179,15 @@ nsDocShell::GetDomWindow(mozIDOMWindowProxy** aWindow) {
+@@ -3180,7 +3180,15 @@ nsDocShell::GetDomWindow(mozIDOMWindowProxy** aWindow) {
  NS_IMETHODIMP
  nsDocShell::GetMessageManager(ContentFrameMessageManager** aMessageManager) {
    RefPtr<ContentFrameMessageManager> mm;

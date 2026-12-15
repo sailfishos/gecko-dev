@@ -153,7 +153,7 @@ index 09a20b9f155c..876fde819d85 100644
              "video_engine/desktop_capture_impl.cc",
              "video_engine/desktop_device_info.cc",
 diff --git a/third_party/libwebrtc/api/video/video_frame_buffer.h b/third_party/libwebrtc/api/video/video_frame_buffer.h
-index aaf786699f1c..6ab74367144b 100644
+index 4e5d40c3f37c..0f87caa66e28 100644
 --- a/third_party/libwebrtc/api/video/video_frame_buffer.h
 +++ b/third_party/libwebrtc/api/video/video_frame_buffer.h
 @@ -169,7 +169,7 @@ class RTC_EXPORT I420BufferInterface : public PlanarYuv8Buffer {
@@ -166,7 +166,7 @@ index aaf786699f1c..6ab74367144b 100644
  
   protected:
 diff --git a/third_party/libwebrtc/modules/video_capture/BUILD.gn b/third_party/libwebrtc/modules/video_capture/BUILD.gn
-index f3a09975e537..0ecd089a9877 100644
+index 26564c966c68..b59ef2278fac 100644
 --- a/third_party/libwebrtc/modules/video_capture/BUILD.gn
 +++ b/third_party/libwebrtc/modules/video_capture/BUILD.gn
 @@ -71,7 +71,15 @@ if (!build_with_chromium || is_linux || is_chromeos) {
@@ -698,7 +698,7 @@ index 000000000000..4bee2416a122
 +
 +#endif // WEBRTC_MODULES_VIDEO_CAPTURE_MAIN_SOURCE_SFOS_VIDEO_CAPTURE_SFOS_H_
 diff --git a/third_party/libwebrtc/modules/video_capture/video_capture_impl.cc b/third_party/libwebrtc/modules/video_capture/video_capture_impl.cc
-index 02404697ada2..d3698717473c 100644
+index 1a12020b64f9..b01ed116264c 100644
 --- a/third_party/libwebrtc/modules/video_capture/video_capture_impl.cc
 +++ b/third_party/libwebrtc/modules/video_capture/video_capture_impl.cc
 @@ -338,5 +338,16 @@ uint32_t VideoCaptureImpl::CalculateFrameRate(int64_t now_ns) {

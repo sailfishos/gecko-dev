@@ -17,10 +17,10 @@ config paths so context sharing remains unchanged.
  3 files changed, 18 insertions(+), 3 deletions(-)
 
 diff --git a/dom/canvas/WebGLContext.cpp b/dom/canvas/WebGLContext.cpp
-index 97def114a0f80..548b149651c4c 100644
+index 84bc412dfc83d..b2a3865213ad8 100644
 --- a/dom/canvas/WebGLContext.cpp
 +++ b/dom/canvas/WebGLContext.cpp
-@@ -282,6 +282,7 @@ bool WebGLContext::CreateAndInitGL(
+@@ -283,6 +283,7 @@ bool WebGLContext::CreateAndInitGL(
    }
  
    auto flags = gl::CreateContextFlags::PREFER_ROBUSTNESS;
