@@ -15,7 +15,7 @@ Differential Revision: https://phabricator.services.mozilla.com/D220703
  6 files changed, 8 insertions(+), 8 deletions(-)
 
 diff --git a/Cargo.lock b/Cargo.lock
-index 78d068faee56..4fde98083c3b 100644
+index 3c91ee21cbeb..678dea44ed3c 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
 @@ -2267,9 +2267,9 @@ dependencies = [

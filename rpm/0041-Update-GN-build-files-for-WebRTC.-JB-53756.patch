@@ -19,10 +19,10 @@ Co-authored-by: Denis Grigorev <d.grigorev@omprussia.ru>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/third_party/libwebrtc/webrtc.gni b/third_party/libwebrtc/webrtc.gni
-index 491a67e55efc..c654050ddc2a 100644
+index fb7f1fd360bb..065381f939b6 100644
 --- a/third_party/libwebrtc/webrtc.gni
 +++ b/third_party/libwebrtc/webrtc.gni
-@@ -157,7 +157,7 @@ declare_args() {
+@@ -161,7 +161,7 @@ declare_args() {
    # By default it's only enabled on desktop Linux (excludes ChromeOS) and
    # only when using the sysroot as PipeWire is not available in older and
    # supported Ubuntu and Debian distributions.

@@ -81,10 +81,10 @@ index c71f22a22eee..776b83648287 100644
  
  # Add libFuzzer configuration directives
 diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
-index e028c9741483..f308254b6dc3 100644
+index 29c1a102ea27..f479570c38fb 100644
 --- a/modules/libpref/init/StaticPrefList.yaml
 +++ b/modules/libpref/init/StaticPrefList.yaml
-@@ -10206,6 +10206,19 @@
+@@ -10212,6 +10212,19 @@
      mirror: always
  #endif  # ANDROID
  

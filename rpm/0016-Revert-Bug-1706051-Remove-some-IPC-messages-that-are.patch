@@ -79,7 +79,7 @@ index d55591d10a08..671a44ac4bc8 100644
    // When mChildToParentConversionMatrix is Nothing() this value is invalid.
    ScreenRect mTopLevelViewportVisibleRectInBrowserCoords;
 diff --git a/dom/ipc/BrowserParent.cpp b/dom/ipc/BrowserParent.cpp
-index 2cd759ec1e86..ebc6b22a54ec 100644
+index 734a670379c7..34da49d78600 100644
 --- a/dom/ipc/BrowserParent.cpp
 +++ b/dom/ipc/BrowserParent.cpp
 @@ -166,8 +166,8 @@ using namespace mozilla::widget;
@@ -110,7 +110,7 @@ index 2cd759ec1e86..ebc6b22a54ec 100644
    if (mRemoteLayerTreeOwner.IsInitialized()) {
      mRemoteLayerTreeOwner.OwnerContentChanged();
    }
-@@ -3439,6 +3450,30 @@ mozilla::ipc::IPCResult BrowserParent::RecvSetInputContext(
+@@ -3449,6 +3460,30 @@ mozilla::ipc::IPCResult BrowserParent::RecvSetInputContext(
    return IPC_OK();
  }
  
@@ -142,10 +142,10 @@ index 2cd759ec1e86..ebc6b22a54ec 100644
                                     StructuredCloneData* aData,
                                     nsTArray<StructuredCloneData>* aRetVal) {
 diff --git a/dom/ipc/BrowserParent.h b/dom/ipc/BrowserParent.h
-index d5ca28ed484c..6c2b882fc759 100644
+index d9596e6c75bf..93738c415122 100644
 --- a/dom/ipc/BrowserParent.h
 +++ b/dom/ipc/BrowserParent.h
-@@ -403,6 +403,11 @@ class BrowserParent final : public PBrowserParent,
+@@ -405,6 +405,11 @@ class BrowserParent final : public PBrowserParent,
  
    mozilla::ipc::IPCResult RecvHideTooltip();
  

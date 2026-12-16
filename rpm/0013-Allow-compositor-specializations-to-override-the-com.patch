@@ -64,10 +64,10 @@ index ac147fd24159..413c81e10217 100644
  
  }  // namespace layers
 diff --git a/gfx/layers/wr/WebRenderBridgeParent.cpp b/gfx/layers/wr/WebRenderBridgeParent.cpp
-index bcd46f4d2c58..29af6d5d14d8 100644
+index cc6b366414fc..7bd8d0247f0c 100644
 --- a/gfx/layers/wr/WebRenderBridgeParent.cpp
 +++ b/gfx/layers/wr/WebRenderBridgeParent.cpp
-@@ -2939,5 +2939,10 @@ WebRenderBridgeParentRef::~WebRenderBridgeParentRef() {
+@@ -2950,5 +2950,10 @@ WebRenderBridgeParentRef::~WebRenderBridgeParentRef() {
    MOZ_ASSERT(!mWebRenderBridge);
  }
  

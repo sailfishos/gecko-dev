@@ -24,10 +24,10 @@ default value of the preference from true to false so as to allow this.
  4 files changed, 26 insertions(+), 2 deletions(-)
 
 diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
-index 3e005dac3b1a..e028c9741483 100644
+index fa12f2ef2dd2..29c1a102ea27 100644
 --- a/modules/libpref/init/StaticPrefList.yaml
 +++ b/modules/libpref/init/StaticPrefList.yaml
-@@ -5075,6 +5075,29 @@
+@@ -5081,6 +5081,29 @@
  #endif
    mirror: always
  

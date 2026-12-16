@@ -62,7 +62,7 @@ index 6534fcd2c862..a84391981551 100644
         (mDecoder && mDecoder->IsSeeking()) || IsEligibleForAutoplay() ||
         (mMediaSource ? mProgressTimer : mNetworkState == NETWORK_LOADING));
 diff --git a/dom/media/MediaDecoder.cpp b/dom/media/MediaDecoder.cpp
-index f7a8d4e644a3..05d5333d5b30 100644
+index 05a7c6a9ea10..2e6afc0809da 100644
 --- a/dom/media/MediaDecoder.cpp
 +++ b/dom/media/MediaDecoder.cpp
 @@ -19,6 +19,7 @@
@@ -101,7 +101,7 @@ index f7a8d4e644a3..05d5333d5b30 100644
  class MediaMemoryTracker : public nsIMemoryReporter {
    virtual ~MediaMemoryTracker();
  
-@@ -769,6 +781,11 @@ void MediaDecoder::MetadataLoaded(
+@@ -781,6 +793,11 @@ void MediaDecoder::MetadataLoaded(
        aInfo->mAudio.mChannels, aInfo->mAudio.mRate, aInfo->HasAudio(),
        aInfo->HasVideo());
  
@@ -113,7 +113,7 @@ index f7a8d4e644a3..05d5333d5b30 100644
    mMediaSeekable = aInfo->mMediaSeekable;
    mMediaSeekableOnlyInBufferedRanges =
        aInfo->mMediaSeekableOnlyInBufferedRanges;
-@@ -970,6 +987,16 @@ void MediaDecoder::ChangeState(PlayState aState) {
+@@ -985,6 +1002,16 @@ void MediaDecoder::ChangeState(PlayState aState) {
    MOZ_ASSERT(NS_IsMainThread());
    MOZ_ASSERT(!IsShutdown(), "SHUTDOWN is the final state.");
  

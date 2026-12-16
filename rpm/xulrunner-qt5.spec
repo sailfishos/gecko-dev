@@ -1,4 +1,4 @@
-%define greversion    115.44.0
+%define greversion    115.47.0
 %define milestone     %{greversion}
 
 %define embedlite_config merqtxulrunner

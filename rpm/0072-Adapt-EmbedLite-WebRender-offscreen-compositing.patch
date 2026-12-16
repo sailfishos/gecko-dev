@@ -59,7 +59,7 @@ into the cutout area.
  create mode 100644 widget/EmbedLiteCompositorWidget.h
 
 diff --git a/dom/base/Document.cpp b/dom/base/Document.cpp
-index f8e0326a1a0d..6d0d3b2cd124 100644
+index 5cca6a2629d1..db051d920b67 100644
 --- a/dom/base/Document.cpp
 +++ b/dom/base/Document.cpp
 @@ -155,6 +155,7 @@
@@ -70,7 +70,7 @@ index f8e0326a1a0d..6d0d3b2cd124 100644
  #include "mozilla/dom/DOMImplementation.h"
  #include "mozilla/dom/DOMIntersectionObserver.h"
  #include "mozilla/dom/DOMStringList.h"
-@@ -1462,6 +1463,7 @@ Document::Document(const char* aContentType)
+@@ -1485,6 +1486,7 @@ Document::Document(const char* aContentType)
        mHttpsOnlyStatus(nsILoadInfo::HTTPS_ONLY_UNINITIALIZED),
        mViewportType(Unknown),
        mViewportFit(ViewportFitType::Auto),
@@ -78,7 +78,7 @@ index f8e0326a1a0d..6d0d3b2cd124 100644
        mSubDocuments(nullptr),
        mHeaderData(nullptr),
        mServoRestyleRootDirtyBits(0),
-@@ -10741,6 +10743,42 @@ ViewportMetaData Document::GetViewportMetaData() const {
+@@ -10764,6 +10766,42 @@ ViewportMetaData Document::GetViewportMetaData() const {
                                         : ViewportMetaData();
  }
  
@@ -708,10 +708,10 @@ index dede7ce6ed23..318a6778cea3 100644
    sInstance->mPendingCompositorBridges.AppendElement(bridge);
    return bridge.forget();
 diff --git a/gfx/layers/wr/WebRenderBridgeParent.cpp b/gfx/layers/wr/WebRenderBridgeParent.cpp
-index 29af6d5d14d8..6a35e287e793 100644
+index 7bd8d0247f0c..bf7b3ed2b154 100644
 --- a/gfx/layers/wr/WebRenderBridgeParent.cpp
 +++ b/gfx/layers/wr/WebRenderBridgeParent.cpp
-@@ -2941,6 +2941,12 @@ WebRenderBridgeParentRef::~WebRenderBridgeParentRef() {
+@@ -2952,6 +2952,12 @@ WebRenderBridgeParentRef::~WebRenderBridgeParentRef() {
  
  void WebRenderBridgeParent::CompositeToDefaultTarget(
      VsyncId aId, wr::RenderReasons aReasons) {
@@ -1274,10 +1274,10 @@ index 46de5e96410f..2d2669c09841 100644
    void PrependSheetOfType(Origin, StyleSheet*);
    void AppendSheetOfType(Origin, StyleSheet*);
 diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
-index f308254b6dc3..8314bf9e0316 100644
+index f479570c38fb..be0d6b1c57f0 100644
 --- a/modules/libpref/init/StaticPrefList.yaml
 +++ b/modules/libpref/init/StaticPrefList.yaml
-@@ -11925,7 +11925,7 @@
+@@ -11931,7 +11931,7 @@
  - name: network.process.enabled
    type: RelaxedAtomicBool
    mirror: always
